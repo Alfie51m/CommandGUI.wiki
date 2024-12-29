@@ -40,7 +40,6 @@ Welcome to the **CommandGUI** plugin wiki! This plugin offers a customizable gra
 | `commandgui.book`        | Allows players to receive the Knowledge Book.         | OP          |
 | `commandgui.give`        | Allows giving the Knowledge Book to other players.    | OP          |
 | `commandgui.reload`      | Allows reloading the plugin configuration.            | OP          |
-
 | `commandgui.bypass`      | Bypasses cooldowns for GUI items.                     | OP          |
 
 ---
